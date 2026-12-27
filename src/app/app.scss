@@ -249,21 +249,40 @@ h2 {
   flex-wrap: wrap;
 }
 
+.album {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  justify-items: center;
+  gap: 45px 35px;
+  max-width: 600px;
+  margin: 55px auto;
+}
+
 .fotografia {
-  width: 220px;
+  width: 100%;
+  max-width: 250px;
   background: #f0e5ce;
-  padding: 12px 12px 35px;
+  padding: 12px 12px 25px;
   margin: 0;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
   transition: transform 0.3s ease;
 }
 
 .foto-uno {
-  transform: rotate(-5deg);
+  transform: rotate(-4deg);
 }
 
 .foto-dos {
-  transform: rotate(5deg);
+  transform: rotate(4deg);
+}
+
+.foto-tres {
+  transform: rotate(3deg);
+}
+
+.foto-cuatro {
+  transform: rotate(-3deg);
 }
 
 .fotografia:hover {
@@ -272,8 +291,8 @@ h2 {
 
 .fotografia img {
   width: 100%;
-  height: 190px;
-  object-fit: cover;
+  height: 230px;
+  object-fit: contain;
   display: block;
   background: #d8c9ac;
 }
@@ -282,7 +301,9 @@ h2 {
   color: #49382d;
   font-family: 'Cormorant Garamond', serif;
   font-size: 17px;
-  margin-top: 10px;
+  line-height: 1.3;
+  margin-top: 12px;
+  text-align: center;
 }
 
 .carta {
@@ -522,13 +543,23 @@ h2 {
   }
 
   .album {
-    gap: 30px;
-  }
+  grid-template-columns: 1fr;
+  gap: 35px;
+  max-width: 320px;
+}
 
   .fotografia {
-    width: min(220px, 85%);
-  }
+  width: 100%;
+  max-width: 280px;
+}
 
+  .fotografia img {
+  height: 240px;
+}
+
+  .fotografia figcaption {
+  font-size: 18px;
+}
   .texto-capitulo {
     font-size: 19px;
   }
@@ -537,6 +568,16 @@ h2 {
     padding: 15px 20px 25px;
   }
 
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .album {
+    max-width: 550px;
+    gap: 35px 25px;
+  }
+
+  .fotografia img {
+    height: 210px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
