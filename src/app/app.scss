@@ -1,0 +1,556 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.pagina {
+  min-height: 100vh;
+  background: radial-gradient(
+    ellipse at 50% 35%,
+    #285143 0%,
+    #193b32 55%,
+    #102820 100%
+  );
+  color: #f0e5ce;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.encabezado {
+  width: 100%;
+  padding: 28px 8%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #c5a46d;
+  border-bottom: 1px solid rgba(197, 164, 109, 0.2);
+  position: relative;
+  z-index: 2;
+}
+
+.contenido {
+  width: 100%;
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 30px;
+}
+
+.contenido.saliendo > section {
+  animation: salidaCapitulo 0.22s ease forwards;
+  pointer-events: none;
+}
+
+.contenido.entrando > section {
+  animation: entradaCapitulo 0.65s ease both;
+}
+
+@keyframes salidaCapitulo {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes entradaCapitulo {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.bienvenida,
+.despedida {
+  text-align: center;
+  width: 100%;
+  max-width: 650px;
+  animation: aparecer 0.8s ease;
+}
+
+.adorno,
+.estrella {
+  color: #c5a46d;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.etiqueta {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #c5a46d;
+  margin-bottom: 25px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: clamp(65px, 12vw, 110px);
+  line-height: 0.82;
+  margin: 0;
+  letter-spacing: -3px;
+}
+
+h1 span,
+h2 span {
+  color: #c5a46d;
+  font-style: italic;
+}
+
+.separador {
+  color: #c5a46d;
+  font-size: 32px;
+  margin: 35px 0 20px;
+}
+
+.descripcion {
+  max-width: 410px;
+  margin: auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.5;
+  color: #e5dac5;
+}
+
+.destinatario {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin: 35px 0;
+  color: #c5a46d;
+}
+
+.boton {
+  padding: 15px 28px;
+  border: 1px solid #c5a46d;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.boton-principal {
+  background: #c5a46d;
+  color: #193b32;
+}
+
+.boton-principal:hover {
+  background: #e2c58e;
+  transform: translateY(-3px);
+}
+
+.boton span {
+  margin-left: 15px;
+}
+
+.decoracion-inferior {
+  margin-top: 65px;
+  color: #c5a46d;
+  letter-spacing: 15px;
+  opacity: 0.7;
+}
+
+.capitulo {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  animation: aparecer 0.6s ease;
+}
+
+h2 {
+  font-size: clamp(42px, 7vw, 65px);
+  line-height: 0.98;
+  margin: 0 0 35px;
+}
+
+.discord {
+  max-width: 440px;
+  margin: 0 auto 35px;
+  padding: 35px 20px;
+  border: 1px solid rgba(197, 164, 109, 0.5);
+  background: rgba(10, 30, 24, 0.4);
+}
+
+.discord-icon {
+  font-size: 55px;
+  color: #c5a46d;
+  margin-bottom: 15px;
+}
+
+.discord > span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #c5a46d;
+}
+
+.discord p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  margin-bottom: 0;
+}
+
+.linea {
+  width: 45px;
+  height: 1px;
+  background: #c5a46d;
+  margin: 20px auto;
+}
+
+.texto-capitulo {
+  max-width: 530px;
+  margin: 30px auto;
+  text-align: left;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.65;
+  color: #e5dac5;
+}
+
+.introduccion {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  color: #e5dac5;
+  margin: -10px auto 40px;
+  max-width: 480px;
+}
+
+.album {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  margin: 50px auto;
+  flex-wrap: wrap;
+}
+
+.fotografia {
+  width: 220px;
+  background: #f0e5ce;
+  padding: 12px 12px 35px;
+  margin: 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.foto-uno {
+  transform: rotate(-5deg);
+}
+
+.foto-dos {
+  transform: rotate(5deg);
+}
+
+.fotografia:hover {
+  transform: rotate(0) translateY(-8px);
+}
+
+.fotografia img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  background: #d8c9ac;
+}
+
+.fotografia figcaption {
+  color: #49382d;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  margin-top: 10px;
+}
+
+.carta {
+  max-width: 570px;
+  margin: 0 auto 40px;
+  padding: 45px 50px;
+  background: linear-gradient(
+    rgba(240, 229, 206, 0.96),
+    rgba(232, 217, 188, 0.96)
+  );
+  color: #49382d;
+  text-align: left;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+  border: 1px solid #c5a46d;
+}
+
+.carta-adorno {
+  text-align: center;
+  color: #a17b43;
+  font-size: 25px;
+}
+
+.fecha {
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin: 20px 0 30px;
+  color: #92754a;
+}
+
+.carta h3 {
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.carta p:not(.fecha) {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.firma {
+  text-align: right;
+  margin-top: 35px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.firma span {
+  font-size: 27px;
+  font-style: italic;
+}
+
+.regalo {
+  font-size: 85px;
+  margin: 30px 0;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+.despedida h2 {
+  font-size: clamp(55px, 10vw, 85px);
+}
+
+.mensaje-final {
+  max-width: 420px;
+  margin: 30px auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.5;
+}
+
+.despedida h3 {
+  font-size: 42px;
+  color: #c5a46d;
+  margin-bottom: 10px;
+}
+
+.firma-final {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin: 30px 0;
+}
+
+.boton-secundario {
+  background: transparent;
+  color: #c5a46d;
+}
+
+.boton-secundario:hover {
+  background: #c5a46d;
+  color: #193b32;
+}
+
+.pie {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.progreso {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #c5a46d;
+}
+
+.progreso-fondo {
+  height: 2px;
+  flex: 1;
+  background: rgba(197, 164, 109, 0.2);
+}
+
+.progreso-actual {
+  height: 100%;
+  background: #c5a46d;
+  transition: width 0.5s ease;
+}
+
+.navegacion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #c5a46d;
+}
+
+.volver {
+  border: none;
+  background: transparent;
+  color: #c5a46d;
+  cursor: pointer;
+  font: inherit;
+}
+
+.volver:hover {
+  color: #fff;
+}
+
+.nieve {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.nieve span {
+  position: absolute;
+  top: -15px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #f0e5ce;
+  opacity: 0.5;
+  animation: nevar 12s linear infinite;
+}
+
+.nieve span:nth-child(2n) {
+  animation-duration: 17s;
+  width: 3px;
+  height: 3px;
+}
+
+.nieve span:nth-child(3n) {
+  animation-duration: 20s;
+  opacity: 0.3;
+}
+
+@for $i from 1 through 30 {
+  .nieve span:nth-child(#{$i}) {
+    left: random(100) * 1%;
+    animation-delay: random(12) * -1s;
+  }
+}
+
+@keyframes nevar {
+  from {
+    transform: translateY(-20px);
+  }
+
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes flotar {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .encabezado {
+    padding: 22px 5%;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .contenido {
+    padding: 50px 18px;
+  }
+
+  .descripcion {
+    font-size: 21px;
+  }
+
+  .carta {
+    padding: 30px 25px;
+  }
+
+  .carta p:not(.fecha) {
+    font-size: 18px;
+  }
+
+  .album {
+    gap: 30px;
+  }
+
+  .fotografia {
+    width: min(220px, 85%);
+  }
+
+  .texto-capitulo {
+    font-size: 19px;
+  }
+
+  .pie {
+    padding: 15px 20px 25px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .contenido,
+  .contenido.saliendo,
+  .contenido.entrando > section,
+  .bienvenida,
+  .capitulo,
+  .despedida,
+  .regalo,
+  .nieve span {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}

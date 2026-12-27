@@ -1,0 +1,323 @@
+<div class="pagina">
+
+  <div class="nieve">
+    @for (n of copos; track n) {
+      <span></span>
+    }
+  </div>
+
+  <header class="encabezado">
+    <span>✦ CHRISTMAS MEMORIES ✦</span>
+    <span>25/12/2026</span>
+  </header>
+
+  <main
+  class="contenido"
+  [class.saliendo]="fase() === 'salida'"
+  [class.entrando]="fase() === 'entrada'"
+  >
+
+    @if (paso() === 0) {
+      <section class="bienvenida">
+
+        <div class="adorno">✦</div>
+
+        <p class="etiqueta">UNA PEQUEÑA SORPRESA NAVIDEÑA</p>
+
+        <h1>Christmas<br><span>Memories</span></h1>
+
+        <div class="separador">❧</div>
+
+        <p class="descripcion">
+          Hay regalos que no vienen envueltos en papel,
+          sino en recuerdos, momentos y pequeñas historias.
+        </p>
+
+        <p class="destinatario">
+          Un regalo especialmente para vos.
+        </p>
+
+        <button class="boton boton-principal" (click)="avanzar()">
+          Abrir mi regalo <span>→</span>
+        </button>
+
+        <div class="decoracion-inferior">❄ ✧ ❄</div>
+
+      </section>
+    }
+
+    @if (paso() === 1) {
+      <section class="capitulo">
+
+        <p class="etiqueta">CAPÍTULO I · EL COMIENZO</p>
+
+        <h2>Todo comenzó<br><span>con una conexión.</span></h2>
+
+        <div class="discord">
+
+          <div class="discord-icon">◉</div>
+
+          <span>ONLINE · KATASTROFE</span>
+
+          <div class="linea"></div>
+
+          <p>
+            Un servidor, algunas conversaciones
+            y una amistad inesperada.
+          </p>
+
+        </div>
+
+        <div class="texto-capitulo">
+
+          <p>
+            A veces las mejores amistades aparecen
+            de las formas más inesperadas.
+          </p>
+
+          <p>
+            En este caso, todo comenzó en una llamada peculiar,
+            en un servidor de Discord, entre pocos mensajes,
+            charlas y momentos compartidos.
+          </p>
+
+          <p>
+            Y aunque quizás al principio no lo imaginábamos,
+            terminó convirtiéndose en una amistad
+            que vale la pena recordar.
+          </p>
+
+        </div>
+
+        <button class="boton boton-principal" (click)="avanzar()">
+          Continuar <span>→</span>
+        </button>
+
+      </section>
+    }
+
+    @if (paso() === 2) {
+      <section class="capitulo">
+
+        <p class="etiqueta">CAPÍTULO II · LOS RECUERDOS</p>
+
+        <h2>Pequeños momentos,<br><span>grandes recuerdos.</span></h2>
+
+        <p class="introduccion">
+          No hacen falta cientos de fotografías
+          para recordar los momentos que valen la pena.
+        </p>
+
+        <div class="album">
+
+          <figure class="fotografia foto-uno">
+
+            <img
+              src="/imagenes/Recuerdo1.png"
+              alt="Primer recuerdo"
+            >
+
+            <figcaption>
+              Un recuerdo para guardar, las +200 horas en Llamada, cuando te ofreciste a ayudarnos.
+            </figcaption>
+
+          </figure>
+
+          <figure class="fotografia foto-dos">
+
+            <img
+              src="/imagenes/Recuerdo2.png"
+              alt="Segundo recuerdo"
+            >
+
+            <figcaption>
+              Match con el Insano de Gohrx, quien se lo hubiera imaginado. ¿no?
+            </figcaption>
+
+          </figure>
+          <figure class="fotografia foto-tres">
+
+            <img
+              src="/imagenes/Recuerdo3.png"
+              alt="Tercer recuerdo"
+            >
+
+            <figcaption>
+              Descubriendo tu Fanatismo por las Chivas y ese final todo intenso.
+            </figcaption>
+
+          </figure>
+          <figure class="fotografia foto-cuatro">
+
+            <img
+              src="/imagenes/Recuerdo4.png"
+              alt="Cuarto recuerdo"
+            >
+
+            <figcaption>
+              Demostrando tu apoyo a las personas que aprecias y que te importan.
+              (ejemplo: cotta)
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+        <div class="texto-capitulo">
+
+          <p>
+            Quizás sean solamente tres imagenes,
+            pero detrás de cada una hay un momento
+            que merece quedarse.
+          </p>
+
+          <p>
+            Y quién sabe cuántos recuerdos más nos esperan.
+          </p>
+
+        </div>
+
+        <button class="boton boton-principal" (click)="avanzar()">
+          Continuar <span>→</span>
+        </button>
+
+      </section>
+    }
+
+    @if (paso() === 3) {
+      <section class="capitulo">
+
+        <p class="etiqueta">CAPÍTULO III · UNAS PALABRAS</p>
+
+        <h2>Una carta<br><span>para vos.</span></h2>
+
+        <div class="carta">
+
+          <div class="carta-adorno">✦</div>
+
+          <p class="fecha">25 DE DICIEMBRE</p>
+
+          <h3>Querido Steven:</h3>
+
+          <p>
+            Quería aprovechar esta Navidad para dejarte
+            un pequeño detalle y agradecerte por
+            los momentos compartidos.
+          </p>
+
+          <p>
+            Aunque nuestra amistad haya comenzado
+            a través de Katastrofe y no hablemos mucho, eso no significa
+            que sea menos importante.
+            Al final, detrás de cada pantalla hay personas,
+            historias y momentos que terminan significando algo.
+          </p>
+
+          <p>
+            Gracias por las charlas, las risas,
+            las ocurrencias y también por esos momentos
+            en los que simplemente compartir un rato
+            ya era suficiente.
+          </p>
+
+          <p>
+            Espero que el próximo año venga acompañado
+            de cosas buenas, nuevos proyectos,
+            muchas alegrías y, por supuesto,
+            más momentos para compartir.
+          </p>
+
+          <p>
+            No voy a hacer esto demasiado sentimental
+            porque tampoco quiero que te pongas asi, sino que disfrutes lo que tienes ahora.
+          </p>
+
+          <p>
+            ¡Feliz Navidad! Te deseo lo mejor y espero
+            que sigamos compartiendo muchas más aventuras.
+          </p>
+
+          <div class="firma">
+            Con aprecio,<br>
+            <span>Tu Secret Santa</span>
+          </div>
+
+          <div class="carta-adorno">❧</div>
+
+        </div>
+
+        <button class="boton boton-principal" (click)="avanzar()">
+          Una última sorpresa <span>→</span>
+        </button>
+
+      </section>
+    }
+
+    @if (paso() === 4) {
+      <section class="despedida">
+
+        <div class="estrella">✧</div>
+
+        <p class="etiqueta">CAPÍTULO FINAL</p>
+
+        <h2>May your days<br><span>be merry.</span></h2>
+
+        <div class="regalo">🎁</div>
+
+        <p class="mensaje-final">
+          Que nunca falten motivos para sonreír,
+          personas con quienes compartir y nuevos recuerdos
+          que valga la pena guardar, tal vez en fotografías,
+          tal vez en palabras, o simplemente en la memoria.
+          pese a que pueden pasar muchisimas cosas, como que algunos lleguen,
+          y otros se vayan, lo importante es que siempre hay algo que recordar y que nos hace....
+          sonreír, disfrutar, y sobre todas las cosas, Crecer.
+
+          No puedo hacer que ella vuelva, pero si puedo decirte que vos sigas creciendo y que sigas siendo la persona que sos, y que nunca dejes de serlo.
+        </p>
+
+        <h3>¡Feliz Navidad!</h3>
+
+        <p class="firma-final">
+          Con mucho aprecio. Tu Secret Santa (hay que dormir a Manolo) ✦
+        </p>
+
+        <button class="boton boton-secundario" (click)="reiniciar()">
+          Volver a recorrer los recuerdos
+        </button>
+
+      </section>
+    }
+
+  </main>
+
+  <footer class="pie">
+
+    <div class="progreso">
+
+      <div class="progreso-fondo">
+        <div
+          class="progreso-actual"
+          [style.width.%]="progreso()">
+        </div>
+      </div>
+
+      <span>{{ paso() + 1 }} / {{ totalPasos }}</span>
+
+    </div>
+
+    <div class="navegacion">
+
+      @if (paso() > 0) {
+        <button class="volver" (click)="retroceder()">
+          ← Anterior
+        </button>
+      }
+
+      <span>MADE WITH PURPOSE ✦</span>
+
+    </div>
+
+  </footer>
+
+</div>
